@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "a-parser"
+version = "4.0.0"
+description = "Official A-Parser HTTP JSON API v2 client for Python (sync + async, all 56 methods across 11 domains)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "A-Parser", email = "support@a-parser.com"},
+]
+keywords = ["a-parser", "aparser", "api", "scraper", "seo"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://a-parser.com/docs/en/api/overview"
+Documentation = "https://a-parser.com/docs/en/api/methods"
+Repository = "https://github.com/a-parser/api-python"
+Issues = "https://github.com/a-parser/api-python/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+a_parser = ["py.typed"]
